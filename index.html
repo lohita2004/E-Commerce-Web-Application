@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Style Mart</title>
+  <link rel="icon" href="shopper.png">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+
+    <div class="left-header">
+      <button class="menu-btn" onclick="openSidebar()">☰</button>
+      <div class="logo">
+        <span>🛒</span>
+        <div>
+
+          <h1>Style Mart</h1>
+          <p>Fashion • Lifestyle • Electronics</p>
+        </div>
+      </div>
+    </div>
+
+    <nav>
+
+      <a href="index.html">🏠 Home</a>
+      <a href="cart.html">🛒 Cart</a>
+      <a href="contact.html">📞 Contact</a>
+
+    </nav>
+
+  </header>
+
+  <!-- SIDEBAR -->
+
+  <aside id="sidebar" class="sidebar">
+
+    <button class="close-btn" onclick="closeSidebar()">❌</button>
+    <h3>Categories</h3>
+
+    <a href="#mens">👔 Mens</a>
+    <a href="#womens">👗 Womens</a>
+    <a href="#shoes">👟 Shoes</a>
+    <a href="#watches">⌚ Watches</a>
+    <a href="#mobile">📱 Mobile</a>
+
+  </aside>
+
+  <div id="overlay" onclick="closeSidebar()"></div>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero">
+
+    <h1>Shop Smart 🛍️</h1>
+    <p>Discover Amazing Products At Best Prices</p>
+
+  </section>
+
+  <!-- MENS -->
+
+  <section id="mens" class="section">
+
+    <h2>👔 Mens Collection</h2>
+
+    <div class="grid">
+      <div class="card">
+        <img src="FORMAL SHIRT.jpg">
+        <h3>Formal Shirt</h3>
+        <p>₹1999</p>
+        <button onclick="addToCart('Formal Shirt',1999)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="JACKET.webp">
+        <h3>Jacket</h3>
+        <p>₹2499</p>
+        <button onclick="addToCart('Jacket',2499)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="JEANS.webp">
+        <h3>Jeans</h3>
+        <p>₹1499</p>
+        <button onclick="addToCart('Jeans',1499)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="T-SHIRT.jpg">
+        <h3>T-Shirt</h3>
+        <p>₹999</p>
+        <button onclick="addToCart('T-Shirt',999)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="HOODIE.jpeg">
+        <h3>Hoodie</h3>
+        <p>₹2299</p>
+        <button onclick="addToCart('Hoodie',2299)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- WOMENS -->
+
+  <section id="womens" class="section">
+
+    <h2>👗 Womens Collection</h2>
+
+    <div class="grid">
+      <div class="card">
+        <img src="DRESS.jpg">
+        <h3>Dress</h3>
+        <p>₹2999</p>
+        <button onclick="addToCart('Dress',2999)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="KURTI.webp">
+        <h3>Kurti</h3>
+        <p>₹1499</p>
+        <button onclick="addToCart('Kurti',1499)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="SAREE.jpg">
+        <h3>Saree</h3>
+        <p>₹3499</p>
+        <button onclick="addToCart('Saree',3499)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="TOP.jpeg">
+        <h3>Top</h3>
+        <p>₹999</p>
+        <button onclick="addToCart('Top',999)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="HANDBAG.webp">
+        <h3>Handbag</h3>
+        <p>₹1999</p>
+        <button onclick="addToCart('Handbag',1999)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOES -->
+
+  <section id="shoes" class="section">
+
+    <h2>👟 Shoes Collection</h2>
+
+    <div class="grid">
+      <div class="card">
+        <img src="NIKE SHOE.jpg">
+        <h3>Nike</h3>
+        <p>₹4999</p>
+        <button onclick="addToCart('Nike',4999)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="ADIDAS SHOE.avif">
+        <h3>Adidas</h3>
+        <p>₹3999</p>
+        <button onclick="addToCart('Adidas',3999)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="PUMA SHOE.webp">
+        <h3>Puma</h3>
+        <p>₹2999</p>
+        <button onclick="addToCart('Puma',2999)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="SPORT SHOE.jpg">
+        <h3>Sports Shoe</h3>
+        <p>₹2499</p>
+        <button onclick="addToCart('Sports Shoe',2499)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="CASUAL SHOE.webp">
+        <h3>Casual Shoe</h3>
+        <p>₹1999</p>
+        <button onclick="addToCart('Casual Shoe',1999)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- WATCHES -->
+
+  <section id="watches" class="section">
+
+    <h2>⌚ Watches Collection</h2>
+
+    <div class="grid">
+      <div class="card">
+        <img src="SMART WATCH.jpg">
+        <h3>Smart Watch</h3>
+        <p>₹5999</p>
+        <button onclick="addToCart('Smart Watch',5999)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="LUXURY WATCH.webp">
+        <h3>Luxury Watch</h3>
+        <p>₹4999</p>
+        <button onclick="addToCart('Luxury Watch',4999)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="DIGITAL WATCH.jpg">
+        <h3>Digital Watch</h3>
+        <p>₹2999</p>
+        <button onclick="addToCart('Digital Watch',2999)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="SPORT WATCH.jpg">
+        <h3>Sport Watch</h3>
+        <p>₹3499</p>
+        <button onclick="addToCart('Sport Watch',3499)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="CLASSIC WATCH.jpg">
+        <h3>Classic Watch</h3>
+        <p>₹3999</p>
+        <button onclick="addToCart('Classic Watch',3999)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MOBILE -->
+
+  <section id="mobile" class="section">
+
+    <h2>📱 Mobile Collection</h2>
+
+    <div class="grid">
+      <div class="card">
+        <img src="I PHONE.webp">
+        <h3>iPhone</h3>
+        <p>₹80000</p>
+        <button onclick="addToCart('iPhone',80000)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="SAMSUNG.avif">
+        <h3>Samsung</h3>
+        <p>₹65000</p>
+        <button onclick="addToCart('Samsung',65000)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="ONE PLUS.png">
+        <h3>OnePlus</h3>
+        <p>₹45000</p>
+        <button onclick="addToCart('OnePlus',45000)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="VIVO.png">
+        <h3>Vivo</h3>
+        <p>₹25000</p>
+        <button onclick="addToCart('Vivo',25000)">Add to Cart</button>
+      </div>
+
+      <div class="card">
+        <img src="REDMI.jpg">
+        <h3>Redmi</h3>
+        <p>₹20000</p>
+        <button onclick="addToCart('Redmi',20000)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h2>🛒 Style Mart</h2>
+      <p>Shop Smart, Live Better.</p>
+      <p>
+        Discover fashion, shoes, watches and mobiles
+        at affordable prices.
+      </p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <a href="index.html">🏠 Home</a>
+      <a href="cart.html">🛒 Cart</a>
+      <a href="contact.html">📞 Contact</a>
+    </div>
+
+    <div class="footer-box">
+      <h3>Categories</h3>
+      <p>👔 Mens</p>
+      <p>👗 Womens</p>
+      <p>👟 Shoes</p>
+      <p>⌚ Watches</p>
+      <p>📱 Mobiles</p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p>📧 stylemart@gmail.com</p>
+      <p>📞 +91 9876543210</p>
+      <p>📍 Chennai, Tamil Nadu</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+
+    <p>
+      © 2026 Style Mart | All Rights Reserved
+    </p>
+
+  </div>
+
+</footer>
+  <script src="script.js"></script>
+  <link rel="stylesheet" href="style.css">
+
+</body>
+
+</html>
